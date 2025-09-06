@@ -1,0 +1,88 @@
+/*************** Reset *********************/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@font-face {
+  font-family: "tinosregular";
+  src: url("fonts/webfontkit-20250904-085626/tinos-bold-webfont.woff2")
+      format("woff2"),
+    url("fonts/webfontkit-20250904-085626/tinos-bolditalic-webfont.woff")
+      format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+h1 {
+  font-family: "tinosregular";
+  font-size: 2rem;
+  background-color: pink;
+  color: white;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+h2 {
+  background-color: rosybrown;
+  color: white;
+  margin-top: 1rem;
+}
+
+p {
+  font-family: "Overpass", sans-serif;
+  margin-block: 0.8rem;
+  font-size: 1.2rem;
+  font-style: normal;
+  text-wrap: pretty;
+}
+
+main {
+  padding: 10px;
+}
+
+header {
+  background-color: grey;
+}
+
+footer {
+  background-color: darkolivegreen;
+  color: white;
+  text-align: center;
+}
+
+dd {
+  margin-bottom: 1rem;
+  background-color: lightblue;
+}
+
+/* Menu links */
+a:link {
+  color: red;
+}
+
+/* visited link */
+a:visited {
+  color: purple;
+}
+
+/* mouse over link */
+a:hover {
+  color: hotpink;
+}
+
+/* selected link */
+a:active {
+  color: blue;
+}
+/* end menu links */
